@@ -12,25 +12,23 @@ header .wrap{height:88px;gap:40px}
 nav{gap:36px}
 nav a{color:var(--ink)}
 nav a[aria-current]{color:var(--green);text-decoration:underline;text-underline-offset:9px;text-decoration-thickness:2px}
-.cv,.button{border:1px solid var(--green);border-radius:6px;padding:6px 16px}
-.button,.cv:hover{color:white;background:var(--green)}
-.button{padding:11px 22px}
-.button:hover{background:#104941;text-decoration:none}
 main{flex:1}
-.hero,.bio{display:grid;align-items:center;grid-template-columns:55% 40%;justify-content:space-between;padding:65px 0 74px}
+.hero h1{font-size:clamp(30px,4.6vw,58px)}
+.lead p:last-child{margin-bottom:0}
+.hero,.bio{display:grid;align-items:center;grid-template-columns:72% 24%;justify-content:space-between;padding:52px 0 56px}
 small{font:12px/1.5 'Courier New',monospace;color:var(--green);letter-spacing:.045em}
 .label{text-transform:uppercase;letter-spacing:.17em;font-weight:bold;display:flex;align-items:center;gap:14px}
 .label:before{content:'';width:38px;height:1px;background:var(--green)}
-h1,h2,h3{font:normal 40px/1.13 Georgia,'Times New Roman',serif;letter-spacing:-.035em;margin:0}
-h1{font-size:clamp(62px,7vw,98px);margin:14px 0 20px;letter-spacing:-.055em}
-h3{font-size:clamp(23px,2.1vw,29px);letter-spacing:-.022em;margin:6px 0 7px}
+h1,h2,h3{font:normal 32px/1.2 Georgia,'Times New Roman',serif;letter-spacing:-.035em;margin:0}
+h1{font-size:clamp(38px,4vw,50px);margin:14px 0 20px;letter-spacing:-.035em}
+h3{font-size:clamp(20px,1.8vw,23px);letter-spacing:-.022em;margin:6px 0 7px}
 h3 a,h2 a{font:inherit;color:inherit}
-p{color:#495958;max-width:60ch;margin:0 0 20px;font-size:17px}
-.intro{font:clamp(22px,2vw,27px)/1.38 Georgia,serif;letter-spacing:-.013em;color:var(--ink);max-width:43ch;margin-bottom:16px}
+p{color:#495958;max-width:76ch;margin:0 0 20px;font-size:16px}
+.intro{font:clamp(19px,1.7vw,22px)/1.45 Georgia,serif;letter-spacing:-.013em;color:var(--ink);max-width:63ch;margin-bottom:16px}
 .actions{gap:30px;margin-top:30px;flex-wrap:wrap}
 .actions a{gap:9px}
-.portrait{aspect-ratio:1;background:url(orbit.svg) center/contain;display:grid;place-items:center}
-.portrait img{width:64%;aspect-ratio:1;object-fit:cover;border-radius:50%;filter:grayscale(100%) contrast(.94)}
+.portrait{justify-self:center;width:min(100%,160px)}
+.portrait img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;filter:grayscale(100%) contrast(.94)}
 section+section,footer{border-top:1px solid var(--rule)}
 .heading{justify-content:space-between;padding:36px 0 24px}
 article{border-top:1px solid var(--rule);display:grid;grid-template-columns:16% 1fr;gap:32px;padding:28px 0;align-items:center;position:relative;padding-right:48px}
@@ -42,14 +40,14 @@ article span{position:absolute;right:5px;top:calc(50% - 14px);color:var(--green)
 .authors,footer{font-size:15px;color:#526460}
 article p{margin:14px 0 8px;max-width:75ch}
 .bio{grid-template-columns:30% 65%;align-items:start;padding:52px 0}
-.lead{padding:60px 0 68px}
+.lead{padding:38px 0 40px}
 .lead h2{margin-top:42px;color:var(--green)}
 footer{gap:24px;padding:32px 0}
 footer span{margin-right:auto}
 @media(max-width:850px){
 header .wrap,nav{gap:20px}
-.hero{grid-template-columns:58% 39%}
-h1{font-size:7vw}
+.hero{grid-template-columns:72% 23%}
+h1{font-size:40px}
 p{font-size:16px}
 .actions{gap:18px}
 }
@@ -57,11 +55,14 @@ p{font-size:16px}
 header .wrap{flex-wrap:wrap;height:auto;padding:17px 0;gap:16px}
 nav{order:3;width:100%;justify-content:space-between}
 .brand{font-size:22px;gap:8px}.brand img{width:33px}
-.cv{padding:4px 11px}
 .hero,.bio{display:block;padding:36px 0}
-.portrait{width:min(64%,260px);margin:32px auto 0}
-h1{font-size:clamp(44px,13vw,74px)}
-h2{font-size:30px}
+.portrait{position:absolute;right:0;top:31px;width:62px}
+h1{font-size:clamp(30px,7vw,40px)}
+h2{font-size:26px}
+.hero{position:relative}
+.hero h1{padding-right:64px;margin-bottom:26px}
+.label{font-size:10px;gap:8px}
+.label:before{width:20px}
 article{display:block;padding:22px 0}
 article img{width:99px;display:block;margin-bottom:12px}
 article span{top:32px}
@@ -73,5 +74,4 @@ footer{flex-wrap:wrap;gap:12px}
 footer span{width:100%}
 .lead{padding:32px 0}
 .lead h2{font-size:7.7vw}
-.button{padding:10px 14px}
 }
